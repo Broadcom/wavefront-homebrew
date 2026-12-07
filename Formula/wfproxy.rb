@@ -1,7 +1,7 @@
 class Wfproxy < Formula
   homepage "https://www.wavefront.com"
-  url "https://51811f5f5eecd3a2.tobs.sptobsg1.vmw.saas.broadcom.com/wf-proxy/wfproxy_macos_proxy-18.0_20260930.zip"
-  sha256 "969fd32edc032e68947aa46fb8463fd88c5eea3ab1fb4b1228b33ad7c6b9ccd1"
+  url "https://51811f5f5eecd3a2.tobs.sptobsg1.vmw.saas.broadcom.com/wf-proxy/wfproxy_macos_proxy-19.0_20261123.zip"
+  sha256 "e227bcca8ed6e9abc62741eb80651f1596a9d687bcc6b5d4ed0f4c8dc79d4924"
 
   depends_on "telegraf" => :optional
   depends_on "java11" => :recommended
